@@ -32,4 +32,4 @@ _BOS ~ Botball Operating System_
 
 BOS - Hydrogen is hoped to be as close to stable as we can get. The hope is that each subsequent version until Hydrogen will improve stability so that we can start with a better foundation after Hydrogen (v30) is released.
 
-There are not actually plans for what Helium and onward will be, that is just in the list to show the pattern that will continue after Hydrogen is finished. As of writing this Hydrogen is the vision for KIPR software.
+There are not actually plans for what Helium and onward will be, that is just in the list to show the pattern that will continue after Hydrogen is finished. As of writing this, Hydrogen is the vision for KIPR software.
